@@ -1,0 +1,1 @@
+MacでCommand + Tabを押すと落ちる
